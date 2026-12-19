@@ -10,8 +10,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/mr-kateba/Blazma-Cyber/releases/latest"><b>Download</b></a> ·
-  <a href="https://github.com/mr-kateba/blazma-launcher-releases/releases/latest">Nakhla launcher</a> ·
+  <a href="https://github.com/mr-kateba/nakhla-cyber/releases/latest"><b>Download</b></a> ·
+  <a href="https://github.com/mr-kateba/nakhla-launcher-releases/releases/latest">Nakhla launcher</a> ·
   <a href="PRIVACY.md">Privacy</a> · <a href="SECURITY.md">Security</a>
 </p>
 
@@ -38,8 +38,8 @@ No account, no activation, no telemetry. Simple mode by default; expert mode sho
 
 ## Install
 Download `Nakhla-Cyber-<version>-x64-setup.exe` from the
-[latest release](https://github.com/mr-kateba/Blazma-Cyber/releases/latest), or install it from the
-[Nakhla launcher](https://github.com/mr-kateba/blazma-launcher-releases/releases/latest). Per-user
+[latest release](https://github.com/mr-kateba/nakhla-cyber/releases/latest), or install it from the
+[Nakhla launcher](https://github.com/mr-kateba/nakhla-launcher-releases/releases/latest). Per-user
 install, no administrator rights. An existing Blazma Cyber install is upgraded in place and keeps
 its settings, keys, quarantine and scheduled checkup.
 

@@ -11,7 +11,7 @@ import { compareSemver, newestRelease, parseSemver, sha256FromSums, type Install
 import type { UpdateCheck, UpdateProgress } from '../../shared/api';
 
 /** The repository keeps its old name; a redirect from a renamed one is followed (GitHub hosts only). */
-export const UPDATE_REPO = 'mr-kateba/Blazma-Cyber';
+export const UPDATE_REPO = 'mr-kateba/nakhla-cyber';
 const UA = { 'user-agent': 'Nakhla-Cyber' };
 
 export class UpdateError extends Error {

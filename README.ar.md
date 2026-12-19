@@ -12,8 +12,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/mr-kateba/Blazma-Cyber/releases/latest"><b>التنزيل</b></a> ·
-  <a href="https://github.com/mr-kateba/blazma-launcher-releases/releases/latest">مشغّل نخلة</a> ·
+  <a href="https://github.com/mr-kateba/nakhla-cyber/releases/latest"><b>التنزيل</b></a> ·
+  <a href="https://github.com/mr-kateba/nakhla-launcher-releases/releases/latest">مشغّل نخلة</a> ·
   <a href="PRIVACY.md">الخصوصية</a>
 </p>
 
@@ -39,8 +39,8 @@
 | ![مركز الخصوصية](docs/screenshots/privacy-ar.png) | ![المظهر الفاتح](docs/screenshots/password-check-light-en.png) |
 
 ## التثبيت
-نزّل `Nakhla-Cyber-<الإصدار>-x64-setup.exe` من [آخر إصدار](https://github.com/mr-kateba/Blazma-Cyber/releases/latest)
-أو ثبّته من [مشغّل نخلة](https://github.com/mr-kateba/blazma-launcher-releases/releases/latest).
+نزّل `Nakhla-Cyber-<الإصدار>-x64-setup.exe` من [آخر إصدار](https://github.com/mr-kateba/nakhla-cyber/releases/latest)
+أو ثبّته من [مشغّل نخلة](https://github.com/mr-kateba/nakhla-launcher-releases/releases/latest).
 التثبيت للمستخدم الحالي دون صلاحيات مسؤول. إذا كان Blazma Cyber مثبتاً يُحدَّث في مكانه ويحتفظ
 بإعداداتك ومفاتيحك والحجر والفحص المجدول.
 
